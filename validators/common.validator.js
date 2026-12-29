@@ -8,7 +8,7 @@ const validateObjectIdParam = (urlParam) => {
             .withMessage(`${urlParam} is required`)
             .bail()
             .custom(value => mongoose.Types.ObjectId.isValid(value))
-            .withMessage('Invalid lead id'),
+            .withMessage(`Invalid ${urlParam}`),
     ]
 }
 
